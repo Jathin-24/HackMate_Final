@@ -1,0 +1,10 @@
+HackMate V4 analyzer fix files
+
+Copy the contents of this archive into your existing HackMate project root, preserving the folder structure. Allow the files to overwrite the existing files.
+
+Only changed Dart source files are included. No database migrations, assets, configuration files, or existing features need to be replaced for this analyzer patch.
+
+After copying, run from the project root:
+  flutter analyze
+
+This patch addresses the compile errors identified in the analyzer output supplied by the project owner. Deprecation and lint notices may remain.

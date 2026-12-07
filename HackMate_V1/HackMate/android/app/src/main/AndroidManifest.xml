@@ -7,6 +7,6 @@
    <intent-filter><action android:name="android.intent.action.SEND"/><category android:name="android.intent.category.DEFAULT"/><data android:mimeType="text/plain"/></intent-filter>
    <intent-filter><action android:name="android.intent.action.SEND_MULTIPLE"/><category android:name="android.intent.category.DEFAULT"/><data android:mimeType="text/plain"/></intent-filter>
   </activity>
-  <meta-data android:name="flutterEmbedding" android:value="2" />
+  <meta-data android:name="flutter_embedding_version" android:value="2" />
  </application>
 </manifest>

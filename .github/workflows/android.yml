@@ -20,17 +20,17 @@ jobs:
           channel: 'stable'
 
       - name: Get dependencies
-        working-directory: HackMate_V1/HackMate
+        working-directory: HackMate_V1
         run: flutter pub get
 
       - name: Build Release APK
-        working-directory: HackMate_V1/HackMate
+        working-directory: HackMate_V1
         run: flutter build apk --release
 
-      - name: Upload APK to GitHub Release
+      - name: Upload APK to Release
         uses: softprops/action-gh-release@v1
         with:
           files: |
-            HackMate_V1/HackMate/build/app/outputs/flutter-apk/app-release.apk
+            HackMate_V1/build/app/outputs/flutter-apk/app-release.apk
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

@@ -20,15 +20,15 @@ jobs:
           channel: 'stable'
 
       - name: Get dependencies
-        working-directory: HackMate_V1
+        working-directory: HackMate_V1/HackMate
         run: flutter pub get
 
       - name: Build Release APK
-        working-directory: HackMate_V1
+        working-directory: HackMate_V1/HackMate
         run: flutter build apk --release
 
       - name: Upload APK as artifact
         uses: actions/upload-artifact@v4
         with:
           name: hackmate-apk
-          path: HackMate_V1/build/app/outputs/flutter-apk/app-release.apk
+          path: HackMate_V1/HackMate/build/app/outputs/flutter-apk/app-release.apk
